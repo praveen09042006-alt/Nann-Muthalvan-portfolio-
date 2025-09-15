@@ -1,0 +1,175 @@
+body {
+
+  background-color: grey;
+
+  color: black;
+
+  font-family: Arial, sans-serif;
+
+  text-align: center;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+.container {
+
+  margin-top: 100px;
+
+}
+
+h1 {
+
+  font-size: 2.5rem;
+
+  margin-bottom: 10px;
+
+}
+
+h1 span {
+
+  display: block;
+
+  border-bottom: 2px solid black;
+
+  padding-bottom: 5px;
+
+}
+
+p {
+
+  font-size: 1.2rem;
+
+  margin: 20px 0;
+
+}
+
+button {
+
+  background: black;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 25px;
+
+  font-size: 1rem;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #333;
+
+}
+
+.form-container {
+
+  display: none;
+
+  margin-top: 40px;
+
+}
+
+input, textarea {
+
+  display: block;
+
+  margin: 12px auto;
+
+  padding: 10px;
+
+  width: 260px;
+
+  border: 1px solid black;
+
+  border-radius: 5px;
+
+  font-size: 1rem;
+
+}
+
+textarea {
+
+  height: 80px;
+
+}
+
+.success {
+
+  margin-top: 20px;
+
+  font-size: 1.2rem;
+
+  font-weight: bold;
+
+  color: green;
+
+}<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>T.Praveen Raj - Mobile Service Registration</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Page 1 -->
+
+  <div class="container" id="page1">
+
+    <h1>Hi I am, <span>T.Praveen Raj</span></h1>
+
+    <p>This website is for using Mobile Service Registration 📱</p>
+
+    <button onclick="goToForm()">Next</button>
+
+  </div>
+
+  <!-- Page 2 -->
+
+  <div class="form-container" id="page2">
+
+    <h2>Mobile Service Registration</h2>
+
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <input type="number" id="mobile" placeholder="Enter mobile number" required>
+
+    <input type="text" id="model" placeholder="Enter mobile model" required>
+
+    <input type="text" id="district" placeholder="Enter district" required>
+
+    <input type="number" id="pincode" placeholder="Enter pin code" required>
+
+    <input type="text" id="area" placeholder="Enter area" required>
+
+    <textarea id="complain" placeholder="Enter your complaint"></textarea>
+
+    <button onclick="submitForm()">Registration</button>
+
+    <p class="success" id="successMessage"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
